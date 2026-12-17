@@ -1,0 +1,46 @@
+{
+    "teams": [
+        "India",
+        "Afghanistan",
+        "Australia",
+        "England",
+        "Pakistan",
+        "South Africa",
+        "New Zealand",
+        "West Indies",
+        "Sri Lanka",
+        "Bangladesh"
+    ],
+    "cities": [
+        "Dubai",
+        "London",
+        "Melbourne",
+        "Mumbai",
+        "Sydney",
+        "Colombo",
+        "Johannesburg",
+        "Lahore",
+        "Auckland",
+        "Barbados",
+        "Chennai",
+        "Kolkata",
+        "Oval",
+        "Banglore",
+        "Hyderabad",
+        "Brisbane",
+        "Perth",
+        "Auckland",
+        "Capedown",
+        "Durban"
+    ],
+    "model_1_metrics": {
+        "r2": 0.9665,
+        "rmse": 6.07,
+        "mae": 4.03
+    },
+    "model_2_metrics": {
+        "accuracy": 0.9995,
+        "log_loss": 0.0063,
+        "roc_auc": 1.0
+    }
+}
